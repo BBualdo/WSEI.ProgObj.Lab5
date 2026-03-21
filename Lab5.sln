@@ -2,6 +2,8 @@
 Microsoft Visual Studio Solution File, Format Version 12.00
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Project1", "Project1\Project1.csproj", "{44542E1E-522F-407B-B21A-DFC62FCBF9A4}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TestProject1", "TestProject1\TestProject1.csproj", "{006259F7-2DB3-45D1-B956-D116D56AEF9B}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -12,5 +14,9 @@ Global
 		{44542E1E-522F-407B-B21A-DFC62FCBF9A4}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{44542E1E-522F-407B-B21A-DFC62FCBF9A4}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{44542E1E-522F-407B-B21A-DFC62FCBF9A4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{006259F7-2DB3-45D1-B956-D116D56AEF9B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{006259F7-2DB3-45D1-B956-D116D56AEF9B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{006259F7-2DB3-45D1-B956-D116D56AEF9B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{006259F7-2DB3-45D1-B956-D116D56AEF9B}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal
